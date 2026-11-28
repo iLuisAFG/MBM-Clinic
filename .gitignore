@@ -1,0 +1,9 @@
+# OS & System
+.DS_Store
+Thumbs.db
+
+# Agent logs & local caches
+.impeccable/hook.cache.json
+.impeccable/config.local.json
+.aider-desk/
+*.log

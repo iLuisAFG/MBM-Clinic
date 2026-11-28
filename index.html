@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="luxury">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MBM Clinic — Clínica multidisciplinaria de alto nivel en salud, estética, odontología, nutrición y bienestar integral en el Estado de México (EDOMEX).">
+  <meta name="theme-color" content="#0E0C0A">
+  <title>MBM Clinic — Tu bienestar, en un solo lugar</title>
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MBM Clinic — Tu bienestar, en un solo lugar">
+  <meta property="og:description" content="Clínica multidisciplinaria con un enfoque integral en salud, belleza y calidad de vida.">
+  <meta property="og:image" content="assets/images/hero-bg.jpg">
+
+  <!-- Preconnect to Google Fonts for zero layout shift -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Accessible Skip Link -->
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- ==========================================================================
+       SITE HEADER / NAVIGATION
+       ========================================================================== -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <!-- Brand Wordmark with Shining Tooth Icon -->
+      <a href="#inicio" class="site-logo" aria-label="MBM Clinic Inicio">
+        <span class="logo-icon-wrapper" aria-hidden="true">
+          <svg class="logo-tooth-shining" width="24" height="26" viewBox="0 0 24 26" fill="none">
+            <!-- Tooth body -->
+            <path d="M7 4C4.5 4 3 6.5 3 9.5C3 13 4.5 16.5 6 19C7 20.5 8 21 9 19.5C10 18 10.5 15.5 12 15.5C13.5 15.5 14 18 15 19.5C16 21 17 20.5 18 19C19.5 16.5 21 13 21 9.5C21 6.5 19.5 4 17 4C14.5 4 13.5 5.5 12 5.5C10.5 5.5 9.5 4 7 4Z" 
+                  fill="url(#headerToothGrad)" stroke="url(#headerToothStrokeGrad)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- Shining Sparkle / Star (upper right) -->
+            <path d="M19 1L19.8 3.2L22 4L19.8 4.8L19 7L18.2 4.8L16 4L18.2 3.2L19 1Z" fill="#FFF"/>
+            <!-- Secondary tiny sparkle (upper left) -->
+            <path d="M5.5 2L5.9 3.1L7 3.5L5.9 3.9L5.5 5L5.1 3.9L4 3.5L5.1 3.1L5.5 2Z" fill="#F0DFC0" opacity="0.9"/>
+            <defs>
+              <linearGradient id="headerToothGrad" x1="4" y1="4" x2="20" y2="21" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FDFBF7"/>
+                <stop offset="45%" stop-color="#E8D3AB"/>
+                <stop offset="85%" stop-color="#C5A059"/>
+                <stop offset="100%" stop-color="#9A7B3E"/>
+              </linearGradient>
+              <linearGradient id="headerToothStrokeGrad" x1="3" y1="4" x2="21" y2="21" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FFF"/>
+                <stop offset="50%" stop-color="#D4AF37"/>
+                <stop offset="100%" stop-color="#7D612B"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <div class="logo-text">
+          <span class="logo-brand">MBM</span>
+          <span class="logo-sub">CLINIC</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu (Essential Sections Only) -->
+      <nav class="desktop-nav" aria-label="Navegación principal">
+        <a href="#especialidades" class="nav-link">Especialidades</a>
+        <a href="#nuestra-clinica" class="nav-link">Nuestra Clínica</a>
+        <a href="#equipo" class="nav-link">Equipo</a>
+        <a href="#instalaciones" class="nav-link">Instalaciones</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </nav>
+
+      <!-- Header Action Pill (WhatsApp Icon) -->
+      <button class="btn-nav-cta" data-open-booking aria-label="Abrir formulario para agendar cita">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12.031 2C6.516 2 2.025 6.49 2.025 12.006c0 1.91.538 3.696 1.47 5.225L2.004 22l4.912-1.464a9.988 9.988 0 0 0 5.115 1.47h.005c5.514 0 10.005-4.49 10.005-10.006C22.041 6.49 17.55 2 12.031 2zm5.795 14.156c-.244.686-1.42 1.306-1.954 1.39-.51.08-1.173.114-1.897-.117-.438-.14-.999-.328-1.72-.64-3.033-1.316-5.006-4.38-5.158-4.582-.152-.202-1.233-1.642-1.233-3.13 0-1.49.778-2.222 1.054-2.527.276-.305.602-.38.803-.38.2 0 .402.002.576.01.186.008.435-.07.68.518.254.61.867 2.115.942 2.27.076.152.126.33.025.532-.1.202-.15.33-.3.506-.152.176-.319.394-.456.529-.153.152-.313.318-.135.624.178.306.79 1.304 1.696 2.11 1.166 1.037 2.15 1.358 2.455 1.51.305.152.482.127.66-.076.177-.203.76-.888.963-1.192.203-.304.406-.254.685-.152.28.102 1.774.836 2.078.988.305.152.508.228.584.355.076.127.076.736-.168 1.422z"/>
+        </svg>
+        <span>Agenda tu cita</span>
+      </button>
+
+      <!-- Mobile Menu Toggle Button -->
+      <button class="mobile-menu-btn" aria-label="Abrir menú de navegación" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Menú móvil">
+    <a href="#especialidades" class="mobile-nav-link">Especialidades</a>
+    <a href="#nuestra-clinica" class="mobile-nav-link">Nuestra Clínica</a>
+    <a href="#equipo" class="mobile-nav-link">Equipo</a>
+    <a href="#instalaciones" class="mobile-nav-link">Instalaciones</a>
+    <a href="#contacto" class="mobile-nav-link">Contacto</a>
+    <button class="btn-primary" data-open-booking style="margin-top: 1rem;">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12.031 2C6.516 2 2.025 6.49 2.025 12.006c0 1.91.538 3.696 1.47 5.225L2.004 22l4.912-1.464a9.988 9.988 0 0 0 5.115 1.47h.005c5.514 0 10.005-4.49 10.005-10.006C22.041 6.49 17.55 2 12.031 2zm5.795 14.156c-.244.686-1.42 1.306-1.954 1.39-.51.08-1.173.114-1.897-.117-.438-.14-.999-.328-1.72-.64-3.033-1.316-5.006-4.38-5.158-4.582-.152-.202-1.233-1.642-1.233-3.13 0-1.49.778-2.222 1.054-2.527.276-.305.602-.38.803-.38.2 0 .402.002.576.01.186.008.435-.07.68.518.254.61.867 2.115.942 2.27.076.152.126.33.025.532-.1.202-.15.33-.3.506-.152.176-.319.394-.456.529-.153.152-.313.318-.135.624.178.306.79 1.304 1.696 2.11 1.166 1.037 2.15 1.358 2.455 1.51.305.152.482.127.66-.076.177-.203.76-.888.963-1.192.203-.304.406-.254.685-.152.28.102 1.774.836 2.078.988.305.152.508.228.584.355.076.127.076.736-.168 1.422z"/>
+      </svg>
+      <span>Agenda tu cita</span>
+      <span class="btn-arrow">→</span>
+    </button>
+  </div>
+
+  <main id="main-content">
+
+    <!-- ==========================================================================
+         HERO SECTION: CINEMATIC LUXURY CLINIC INTERIOR
+         ========================================================================== -->
+    <section id="inicio" class="hero-section" aria-label="Introducción a MBM Clinic">
+      <div class="hero-bg-container">
+        <img 
+          src="assets/images/hero-bg.jpg" 
+          alt="Recepción de lujo de MBM Clinic con mostrador de mármol retroiluminado y orquídeas blancas" 
+          class="hero-bg-image"
+          width="1672"
+          height="941"
+          fetchpriority="high"
+        >
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-overlay-radial"></div>
+
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Tu bienestar,<br>
+            en un solo lugar
+          </h1>
+
+          <p class="hero-subtitle">
+            Clínica multidisciplinaria con un enfoque integral en salud, belleza y calidad de vida.
+          </p>
+
+          <div class="hero-cta-group">
+            <button class="btn-primary" data-open-booking>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.031 2C6.516 2 2.025 6.49 2.025 12.006c0 1.91.538 3.696 1.47 5.225L2.004 22l4.912-1.464a9.988 9.988 0 0 0 5.115 1.47h.005c5.514 0 10.005-4.49 10.005-10.006C22.041 6.49 17.55 2 12.031 2zm5.795 14.156c-.244.686-1.42 1.306-1.954 1.39-.51.08-1.173.114-1.897-.117-.438-.14-.999-.328-1.72-.64-3.033-1.316-5.006-4.38-5.158-4.582-.152-.202-1.233-1.642-1.233-3.13 0-1.49.778-2.222 1.054-2.527.276-.305.602-.38.803-.38.2 0 .402.002.576.01.186.008.435-.07.68.518.254.61.867 2.115.942 2.27.076.152.126.33.025.532-.1.202-.15.33-.3.506-.152.176-.319.394-.456.529-.153.152-.313.318-.135.624.178.306.79 1.304 1.696 2.11 1.166 1.037 2.15 1.358 2.455 1.51.305.152.482.127.66-.076.177-.203.76-.888.963-1.192.203-.304.406-.254.685-.152.28.102 1.774.836 2.078.988.305.152.508.228.584.355.076.127.076.736-.168 1.422z"/>
+              </svg>
+              <span>Agenda tu cita</span>
+              <span class="btn-arrow">→</span>
+            </button>
+          </div>
+
+          <a href="#especialidades" class="hero-scroll-indicator" aria-label="Desplazarse a la sección de especialidades">
+            <span>Desliza para descubrir más</span>
+            <div class="scroll-circle">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <polyline points="19 12 12 19 5 12"></polyline>
+              </svg>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 2: NUESTRAS ESPECIALIDADES
+         ========================================================================== -->
+    <section id="especialidades" class="specialties-section" aria-label="Nuestras Especialidades Médicas y Estéticas">
+      <div class="container">
+        <div class="specialties-header">
+          <h2 class="section-eyebrow centered">NUESTRAS ESPECIALIDADES</h2>
+        </div>
+
+        <div class="specialties-grid">
+          <!-- 1. Odontología -->
+          <button class="specialty-item active" data-specialty="odontologia" aria-expanded="true" aria-controls="panel-odontologia" aria-label="Ver detalles de Odontología">
+            <div class="specialty-badge">
+              <!-- Elegant Tooth Icon SVG -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 4C4.5 4 3 6.5 3 9.5C3 13 4.5 16.5 6 19C7 20.5 8 21 9 19.5C10 18 10.5 15.5 12 15.5C13.5 15.5 14 18 15 19.5C16 21 17 20.5 18 19C19.5 16.5 21 13 21 9.5C21 6.5 19.5 4 17 4C14.5 4 13.5 5.5 12 5.5C10.5 5.5 9.5 4 7 4Z"></path>
+              </svg>
+            </div>
+            <span class="specialty-name">Odontología</span>
+          </button>
+
+          <!-- 2. Cosmetología -->
+          <button class="specialty-item" data-specialty="cosmetologia" aria-expanded="false" aria-controls="panel-cosmetologia" aria-label="Ver detalles de Cosmetología">
+            <div class="specialty-badge">
+              <!-- Lotus Flower Icon SVG -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3C12 3 8 8 8 13C8 16 10 18 12 19C14 18 16 16 16 13C16 8 12 3 12 3Z"></path>
+                <path d="M8 13C5 12 2 14 2 17C2 19 5 20 8 18"></path>
+                <path d="M16 13C19 12 22 14 22 17C22 19 19 20 16 18"></path>
+                <path d="M5 21C8 20.5 16 20.5 19 21"></path>
+              </svg>
+            </div>
+            <span class="specialty-name">Cosmetología</span>
+          </button>
+
+          <!-- 3. Fisioterapia -->
+          <button class="specialty-item" data-specialty="fisioterapia" aria-expanded="false" aria-controls="panel-fisioterapia" aria-label="Ver detalles de Fisioterapia">
+            <div class="specialty-badge">
+              <!-- Running Figure / Movement Icon SVG -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="14" cy="5" r="2"></circle>
+                <path d="M7 21l3-6 3 2 3-5"></path>
+                <path d="M10 11l4-2 3 3"></path>
+                <path d="M5 14l3-2"></path>
+              </svg>
+            </div>
+            <span class="specialty-name">Fisioterapia</span>
+          </button>
+
+          <!-- 4. Nutrición -->
+          <button class="specialty-item" data-specialty="nutricion" aria-expanded="false" aria-controls="panel-nutricion" aria-label="Ver detalles de Nutrición">
+            <div class="specialty-badge">
+              <!-- Minimalist Apple Icon SVG -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2C12 4.5 13.5 6 15 6"></path>
+                <path d="M17.5 7.5C19.5 9.5 20 12.5 19.5 15.5C19 18.5 16.5 21 14 21C12.5 21 12 20 10 20C8 20 7.5 21 6 21C3.5 21 1 18.5 0.5 15.5C0 12.5 0.5 9.5 2.5 7.5C4.5 5.5 7.5 6 9 7.5C10.5 9 11.5 9 12.5 7.5C14 6 15.5 5.5 17.5 7.5Z" transform="translate(2, 0)"></path>
+              </svg>
+            </div>
+            <span class="specialty-name">Nutrición</span>
+          </button>
+
+          <!-- 5. Psicología -->
+          <button class="specialty-item" data-specialty="psicologia" aria-expanded="false" aria-controls="panel-psicologia" aria-label="Ver detalles de Psicología">
+            <div class="specialty-badge">
+              <!-- Brain / Mind Mindset Icon SVG -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9.5 3C7 3 5 5 5 7.5C5 8.5 5.5 9.5 6 10C4 11 3 13 3 15C3 17.5 5 19.5 7.5 19.5C8 19.5 8.5 19.3 9 19"></path>
+                <path d="M14.5 3C17 3 19 5 19 7.5C19 8.5 18.5 9.5 18 10C20 11 21 13 21 15C21 17.5 19 19.5 16.5 19.5C16 19.5 15.5 19.3 15 19"></path>
+                <path d="M9.5 3C11 3 12 4.5 12 6.5V19.5C12 20.5 11 21 9.5 21"></path>
+                <path d="M14.5 3C13 3 12 4.5 12 6.5V19.5C12 20.5 13 21 14.5 21"></path>
+              </svg>
+            </div>
+            <span class="specialty-name">Psicología</span>
+          </button>
+
+          <!-- 6. Medicina Estética -->
+          <button class="specialty-item" data-specialty="medicinaEstetica" aria-expanded="false" aria-controls="panel-medicinaEstetica" aria-label="Ver detalles de Medicina Estética">
+            <div class="specialty-badge">
+              <!-- Aesthetic Face Profile SVG -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 3C12.5 3 15 5.5 15 8.5C15 9.8 14.5 11 13.8 12C14.2 12.8 15 13.5 16 14C17.5 14.8 18 16 18 17.5C18 19.5 16 21 13.5 21H10C7 21 5 19 5 16V13C5 11.5 5.8 10.2 7 9.5V8.5C7 5.5 7.8 3 9 3Z"></path>
+                <path d="M15 8.5C15.8 8.5 16.5 8 16.5 7"></path>
+                <circle cx="12" cy="8" r="0.8" fill="currentColor"></circle>
+              </svg>
+            </div>
+            <span class="specialty-name">Medicina Estética</span>
+          </button>
+        </div>
+
+        <!-- Inline Expandable Specialty Showcase -->
+        <div class="specialty-showcase-container">
+          <!-- 1. Odontología Panel -->
+          <div id="panel-odontologia" class="specialty-panel active" data-panel="odontologia">
+            <div class="specialty-panel-grid">
+              <div class="specialty-panel-left">
+                <h3>Odontología Integral & Estética</h3>
+                <p class="specialty-panel-tagline">Sonrisas armónicas guiadas por tecnología digital de alta precisión</p>
+                <p class="specialty-panel-desc">
+                  En MBM Clinic fusionamos la ciencia odontológica más avanzada con un criterio estético refinado. Nuestros tratamientos respetan la biología natural y maximizan la armonía facial mediante escaneo 3D y diseño computarizado.
+                </p>
+                <div class="specialty-panel-highlight">
+                  <span>✦ Tecnología de escaneo intraoral 3D libre de moldes convencionales</span>
+                </div>
+                <div>
+                  <button class="btn-primary" data-open-booking data-specialty="Odontología">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12.031 2C6.516 2 2.025 6.49 2.025 12.006c0 1.91.538 3.696 1.47 5.225L2.004 22l4.912-1.464a9.988 9.988 0 0 0 5.115 1.47h.005c5.514 0 10.005-4.49 10.005-10.006C22.041 6.49 17.55 2 12.031 2zm5.795 14.156c-.244.686-1.42 1.306-1.954 1.39-.51.08-1.173.114-1.897-.117-.438-.14-.999-.328-1.72-.64-3.033-1.316-5.006-4.38-5.158-4.582-.152-.202-1.233-1.642-1.233-3.13 0-1.49.778-2.222 1.054-2.527.276-.305.602-.38.803-.38.2 0 .402.002.576.01.186.008.435-.07.68.518.254.61.867 2.115.942 2.27.076.152.126.33.025.532-.1.202-.15.33-.3.506-.152.176-.319.394-.456.529-.153.152-.313.318-.135.624.178.306.79 1.304 1.696 2.11 1.166 1.037 2.15 1.358 2.455 1.51.305.152.482.127.66-.076.177-.203.76-.888.963-1.192.203-.304.406-.254.685-.152.28.102 1.774.836 2.078.988.305.152.508.228.584.355.076.127.076.736-.168 1.422z"/>
+                    </svg>
+                    <span>Agenda tu cita en Odontología</span>
+                    <span class="btn-arrow">→</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="specialty-panel-right">
+                <h4>Tratamientos y Procedimientos</h4>
+                <ul class="specialty-treatments-list">
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Diseño de Sonrisa Digital (DSD) personalizado</span>
+                  </li>
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Ortodoncia invisible con alineadores transparentes de última generación</span>
+                  </li>
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Blanqueamiento dental láser de emisión fría sin sensibilidad</span>
+                  </li>
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Carillas de porcelana ultradelgadas de mínima invasión</span>
+                  </li>
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Implantes guiados por tomografía computarizada 3D</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. Cosmetología Panel -->
+          <div id="panel-cosmetologia" class="specialty-panel" data-panel="cosmetologia">
+            <div class="specialty-panel-grid">
+              <div class="specialty-panel-left">
+                <h3>Cosmetología Médica Avanzada</h3>
+                <p class="specialty-panel-tagline">Cuidado celular profundo y revitalización cutánea personalizada</p>
+                <p class="specialty-panel-desc">
+                  Protocolos clínicos diseñados para optimizar la salud de tu piel. Formulaciones de grado médico y aparatología de vanguardia para una tez luminosa, firme y rejuvenecida.
+                </p>
+                <div class="specialty-panel-highlight">
+                  <span>✦ Diagnóstico biométrico digital del biotipo cutáneo en cada sesión</span>
+                </div>
+                <div>
+                  <button class="btn-primary" data-open-booking data-specialty="Cosmetología">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12.031 2C6.516 2 2.025 6.49 2.025 12.006c0 1.91.538 3.696 1.47 5.225L2.004 22l4.912-1.464a9.988 9.988 0 0 0 5.115 1.47h.005c5.514 0 10.005-4.49 10.005-10.006C22.041 6.49 17.55 2 12.031 2zm5.795 14.156c-.244.686-1.42 1.306-1.954 1.39-.51.08-1.173.114-1.897-.117-.438-.14-.999-.328-1.72-.64-3.033-1.316-5.006-4.38-5.158-4.582-.152-.202-1.233-1.642-1.233-3.13 0-1.49.778-2.222 1.054-2.527.276-.305.602-.38.803-.38.2 0 .402.002.576.01.186.008.435-.07.68.518.254.61.867 2.115.942 2.27.076.152.126.33.025.532-.1.202-.15.33-.3.506-.152.176-.319.394-.456.529-.153.152-.313.318-.135.624.178.306.79 1.304 1.696 2.11 1.166 1.037 2.15 1.358 2.455 1.51.305.152.482.127.66-.076.177-.203.76-.888.963-1.192.203-.304.406-.254.685-.152.28.102 1.774.836 2.078.988.305.152.508.228.584.355.076.127.076.736-.168 1.422z"/>
+                    </svg>
+                    <span>Agenda tu cita en Cosmetología</span>
+                    <span class="btn-arrow">→</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="specialty-panel-right">
+                <h4>Tratamientos y Procedimientos</h4>
+                <ul class="specialty-treatments-list">
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Hidrafacial médico con infusión de péptidos y antioxidantes</span>
+                  </li>
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Peelings químicos nanoencapsulados de renovación celular</span>
+                  </li>
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Terapia de microagujas (Microneedling) con factores de crecimiento</span>
+                  </li>
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Drenaje linfático facial y masaje miofascial remodelador</span>
+                  </li>
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Oxigenoterapia hiperbárica dérmica</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Fisioterapia Panel -->
+          <div id="panel-fisioterapia" class="specialty-panel" data-panel="fisioterapia">
+            <div class="specialty-panel-grid">
+              <div class="specialty-panel-left">
+                <h3>Fisioterapia & Rehabilitación Funcional</h3>
+                <p class="specialty-panel-tagline">Restauración del movimiento, equilibrio neuromuscular y bienestar</p>
+                <p class="specialty-panel-desc">
+                  Tratamientos personalizados de fisioterapia traumatológica, deportiva y postural. Acompañamos tu recuperación con terapia manual avanzada y tecnología regenerativa suiza.
+                </p>
+                <div class="specialty-panel-highlight">
+                  <span>✦ Gabinete terapéutico equipado con electroterapia suiza</span>
+                </div>
+                <div>
+                  <button class="btn-primary" data-open-booking data-specialty="Fisioterapia">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12.031 2C6.516 2 2.025 6.49 2.025 12.006c0 1.91.538 3.696 1.47 5.225L2.004 22l4.912-1.464a9.988 9.988 0 0 0 5.115 1.47h.005c5.514 0 10.005-4.49 10.005-10.006C22.041 6.49 17.55 2 12.031 2zm5.795 14.156c-.244.686-1.42 1.306-1.954 1.39-.51.08-1.173.114-1.897-.117-.438-.14-.999-.328-1.72-.64-3.033-1.316-5.006-4.38-5.158-4.582-.152-.202-1.233-1.642-1.233-3.13 0-1.49.778-2.222 1.054-2.527.276-.305.602-.38.803-.38.2 0 .402.002.576.01.186.008.435-.07.68.518.254.61.867 2.115.942 2.27.076.152.126.33.025.532-.1.202-.15.33-.3.506-.152.176-.319.394-.456.529-.153.152-.313.318-.135.624.178.306.79 1.304 1.696 2.11 1.166 1.037 2.15 1.358 2.455 1.51.305.152.482.127.66-.076.177-.203.76-.888.963-1.192.203-.304.406-.254.685-.152.28.102 1.774.836 2.078.988.305.152.508.228.584.355.076.127.076.736-.168 1.422z"/>
+                    </svg>
+                    <span>Agenda tu cita en Fisioterapia</span>
+                    <span class="btn-arrow">→</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="specialty-panel-right">
+                <h4>Tratamientos y Procedimientos</h4>
+                <ul class="specialty-treatments-list">
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Reeducación postural global y análisis biomecánico</span>
+                  </li>
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Terapia manual ortopédica y punción seca</span>
+                  </li>
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Radiofrecuencia terapéutica profunda (Tecarterapia)</span>
+                  </li>
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Rehabilitación funcional de lesiones musculares y articulares</span>
+                  </li>
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Readaptación deportiva y prevención de recidivas</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. Nutrición Panel -->
+          <div id="panel-nutricion" class="specialty-panel" data-panel="nutricion">
+            <div class="specialty-panel-grid">
+              <div class="specialty-panel-left">
+                <h3>Nutrición Clínica & Longevidad</h3>
+                <p class="specialty-panel-tagline">Alimentación basada en evidencia para potenciar tu vitalidad</p>
+                <p class="specialty-panel-desc">
+                  Programas de nutrición integral adaptados a tu metabolismo, estilo de vida y objetivos de salud o estética. Sin dietas restrictivas ni soluciones temporales.
+                </p>
+                <div class="specialty-panel-highlight">
+                  <span>✦ Enfoque preventivo y de medicina antienvejecimiento celular</span>
+                </div>
+                <div>
+                  <button class="btn-primary" data-open-booking data-specialty="Nutrición">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12.031 2C6.516 2 2.025 6.49 2.025 12.006c0 1.91.538 3.696 1.47 5.225L2.004 22l4.912-1.464a9.988 9.988 0 0 0 5.115 1.47h.005c5.514 0 10.005-4.49 10.005-10.006C22.041 6.49 17.55 2 12.031 2zm5.795 14.156c-.244.686-1.42 1.306-1.954 1.39-.51.08-1.173.114-1.897-.117-.438-.14-.999-.328-1.72-.64-3.033-1.316-5.006-4.38-5.158-4.582-.152-.202-1.233-1.642-1.233-3.13 0-1.49.778-2.222 1.054-2.527.276-.305.602-.38.803-.38.2 0 .402.002.576.01.186.008.435-.07.68.518.254.61.867 2.115.942 2.27.076.152.126.33.025.532-.1.202-.15.33-.3.506-.152.176-.319.394-.456.529-.153.152-.313.318-.135.624.178.306.79 1.304 1.696 2.11 1.166 1.037 2.15 1.358 2.455 1.51.305.152.482.127.66-.076.177-.203.76-.888.963-1.192.203-.304.406-.254.685-.152.28.102 1.774.836 2.078.988.305.152.508.228.584.355.076.127.076.736-.168 1.422z"/>
+                    </svg>
+                    <span>Agenda tu cita en Nutrición</span>
+                    <span class="btn-arrow">→</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="specialty-panel-right">
+                <h4>Tratamientos y Procedimientos</h4>
+                <ul class="specialty-treatments-list">
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Evaluación de composición corporal por bioimpedancia segmentaria</span>
+                  </li>
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Planes nutricionales antiinflamatorios y optimización metabólica</span>
+                  </li>
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Nutrición clínica para salud hormonal, tiroidea y digestiva</span>
+                  </li>
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Nutrición deportiva y suplementación micronutricional</span>
+                  </li>
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Monitoreo continuo de glucosa y hábitos sostenibles</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5. Psicología Panel -->
+          <div id="panel-psicologia" class="specialty-panel" data-panel="psicologia">
+            <div class="specialty-panel-grid">
+              <div class="specialty-panel-left">
+                <h3>Psicología & Bienestar Emocional</h3>
+                <p class="specialty-panel-tagline">Un espacio confidencial y seguro para cultivar tu paz mental</p>
+                <p class="specialty-panel-desc">
+                  Atención psicológica profesional con enfoque cognitivo-conductual e integrativo. Herramientas científicas para gestionar el estrés, la ansiedad y fortalecer tu crecimiento personal.
+                </p>
+                <div class="specialty-panel-highlight">
+                  <span>✦ Atención ética, cálida y con estricta confidencialidad médica</span>
+                </div>
+                <div>
+                  <button class="btn-primary" data-open-booking data-specialty="Psicología">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12.031 2C6.516 2 2.025 6.49 2.025 12.006c0 1.91.538 3.696 1.47 5.225L2.004 22l4.912-1.464a9.988 9.988 0 0 0 5.115 1.47h.005c5.514 0 10.005-4.49 10.005-10.006C22.041 6.49 17.55 2 12.031 2zm5.795 14.156c-.244.686-1.42 1.306-1.954 1.39-.51.08-1.173.114-1.897-.117-.438-.14-.999-.328-1.72-.64-3.033-1.316-5.006-4.38-5.158-4.582-.152-.202-1.233-1.642-1.233-3.13 0-1.49.778-2.222 1.054-2.527.276-.305.602-.38.803-.38.2 0 .402.002.576.01.186.008.435-.07.68.518.254.61.867 2.115.942 2.27.076.152.126.33.025.532-.1.202-.15.33-.3.506-.152.176-.319.394-.456.529-.153.152-.313.318-.135.624.178.306.79 1.304 1.696 2.11 1.166 1.037 2.15 1.358 2.455 1.51.305.152.482.127.66-.076.177-.203.76-.888.963-1.192.203-.304.406-.254.685-.152.28.102 1.774.836 2.078.988.305.152.508.228.584.355.076.127.076.736-.168 1.422z"/>
+                    </svg>
+                    <span>Agenda tu cita en Psicología</span>
+                    <span class="btn-arrow">→</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="specialty-panel-right">
+                <h4>Tratamientos y Procedimientos</h4>
+                <ul class="specialty-treatments-list">
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Psicoterapia individual para el manejo del estrés y la ansiedad</span>
+                  </li>
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Terapia cognitivo-conductual y mindfulness clínico</span>
+                  </li>
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Acompañamiento en procesos de cambio y transiciones</span>
+                  </li>
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Fortalecimiento de la autoestima y autoimagen corporal</span>
+                  </li>
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Técnicas de regulación somática y equilibrio emocional</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- 6. Medicina Estética Panel -->
+          <div id="panel-medicinaEstetica" class="specialty-panel" data-panel="medicinaEstetica">
+            <div class="specialty-panel-grid">
+              <div class="specialty-panel-left">
+                <h3>Medicina Estética & Antiaging</h3>
+                <p class="specialty-panel-tagline">Elegancia, naturalidad y rejuvenecimiento no quirúrgico</p>
+                <p class="specialty-panel-desc">
+                  Procedimientos médicos no invasivos orientados a resaltar tu belleza con la máxima sutileza. Priorizamos resultados frescos y armónicos que conservan tu identidad.
+                </p>
+                <div class="specialty-panel-highlight">
+                  <span>✦ Médicos certificados con insumos aprobados por FDA y COFEPRIS</span>
+                </div>
+                <div>
+                  <button class="btn-primary" data-open-booking data-specialty="Medicina Estética">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12.031 2C6.516 2 2.025 6.49 2.025 12.006c0 1.91.538 3.696 1.47 5.225L2.004 22l4.912-1.464a9.988 9.988 0 0 0 5.115 1.47h.005c5.514 0 10.005-4.49 10.005-10.006C22.041 6.49 17.55 2 12.031 2zm5.795 14.156c-.244.686-1.42 1.306-1.954 1.39-.51.08-1.173.114-1.897-.117-.438-.14-.999-.328-1.72-.64-3.033-1.316-5.006-4.38-5.158-4.582-.152-.202-1.233-1.642-1.233-3.13 0-1.49.778-2.222 1.054-2.527.276-.305.602-.38.803-.38.2 0 .402.002.576.01.186.008.435-.07.68.518.254.61.867 2.115.942 2.27.076.152.126.33.025.532-.1.202-.15.33-.3.506-.152.176-.319.394-.456.529-.153.152-.313.318-.135.624.178.306.79 1.304 1.696 2.11 1.166 1.037 2.15 1.358 2.455 1.51.305.152.482.127.66-.076.177-.203.76-.888.963-1.192.203-.304.406-.254.685-.152.28.102 1.774.836 2.078.988.305.152.508.228.584.355.076.127.076.736-.168 1.422z"/>
+                    </svg>
+                    <span>Agenda tu cita en Medicina Estética</span>
+                    <span class="btn-arrow">→</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="specialty-panel-right">
+                <h4>Tratamientos y Procedimientos</h4>
+                <ul class="specialty-treatments-list">
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Modulación de líneas de expresión con neuromoduladores</span>
+                  </li>
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Rellenos dérmicos de ácido hialurónico biocompatible</span>
+                  </li>
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Bioestimuladores de colágeno de larga duración (Radiesse, Sculptra)</span>
+                  </li>
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Tensado cutáneo no invasivo por ultrasonido focalizado (HIFU)</span>
+                  </li>
+                  <li class="specialty-treatment-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Mesoterapia médica con cócteles revitalizantes de vitaminas</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 3: SOBRE MBM CLINIC
+         ========================================================================== -->
+    <section id="nuestra-clinica" class="about-section" aria-label="Acerca de MBM Clinic">
+      <div class="container">
+        <div class="about-grid">
+          <!-- Doctor consultation media -->
+          <div class="about-media">
+            <div class="about-image-wrapper">
+              <img 
+                src="assets/images/sobre-clinica-sonrisa.png" 
+                alt="Sonrisa radiante y atención de vanguardia en MBM Clinic" 
+                class="about-image"
+                width="345"
+                height="171"
+                loading="lazy"
+              >
+            </div>
+          </div>
+
+          <!-- Editorial Content -->
+          <div class="about-content">
+            <span class="section-eyebrow">SOBRE MBM CLINIC</span>
+            <h2 class="section-title text-dark">
+              Salud integral,<br>
+              con los más altos estándares
+            </h2>
+            <p class="section-description">
+              En MBM Clinic unimos experiencia, tecnología y calidez para ofrecerte una atención personalizada en múltiples áreas de la salud y estética.
+            </p>
+            <button class="btn-pill-light" data-open-booking>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.031 2C6.516 2 2.025 6.49 2.025 12.006c0 1.91.538 3.696 1.47 5.225L2.004 22l4.912-1.464a9.988 9.988 0 0 0 5.115 1.47h.005c5.514 0 10.005-4.49 10.005-10.006C22.041 6.49 17.55 2 12.031 2zm5.795 14.156c-.244.686-1.42 1.306-1.954 1.39-.51.08-1.173.114-1.897-.117-.438-.14-.999-.328-1.72-.64-3.033-1.316-5.006-4.38-5.158-4.582-.152-.202-1.233-1.642-1.233-3.13 0-1.49.778-2.222 1.054-2.527.276-.305.602-.38.803-.38.2 0 .402.002.576.01.186.008.435-.07.68.518.254.61.867 2.115.942 2.27.076.152.126.33.025.532-.1.202-.15.33-.3.506-.152.176-.319.394-.456.529-.153.152-.313.318-.135.624.178.306.79 1.304 1.696 2.11 1.166 1.037 2.15 1.358 2.455 1.51.305.152.482.127.66-.076.177-.203.76-.888.963-1.192.203-.304.406-.254.685-.152.28.102 1.774.836 2.078.988.305.152.508.228.584.355.076.127.076.736-.168 1.422z"/>
+              </svg>
+              <span>Agenda tu cita</span>
+              <span class="btn-arrow">→</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 4: NUESTRO EQUIPO (Full Height Photography Layout)
+         ========================================================================== -->
+    <section id="equipo" class="team-section" aria-label="Equipo médico de MBM Clinic">
+      <div class="team-grid">
+        <!-- Left Content -->
+        <div class="team-content">
+          <span class="section-eyebrow">NUESTRO EQUIPO</span>
+          <h2 class="section-title text-light">
+            Especialistas comprometidos<br>
+            con tu bienestar
+          </h2>
+          <p class="section-description text-light">
+            Profesionales altamente capacitados, listos para acompañarte en cada etapa de tu salud y brindarte una atención médica humana y personalizada.
+          </p>
+          <button class="btn-outline-dark" data-open-booking>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.031 2C6.516 2 2.025 6.49 2.025 12.006c0 1.91.538 3.696 1.47 5.225L2.004 22l4.912-1.464a9.988 9.988 0 0 0 5.115 1.47h.005c5.514 0 10.005-4.49 10.005-10.006C22.041 6.49 17.55 2 12.031 2zm5.795 14.156c-.244.686-1.42 1.306-1.954 1.39-.51.08-1.173.114-1.897-.117-.438-.14-.999-.328-1.72-.64-3.033-1.316-5.006-4.38-5.158-4.582-.152-.202-1.233-1.642-1.233-3.13 0-1.49.778-2.222 1.054-2.527.276-.305.602-.38.803-.38.2 0 .402.002.576.01.186.008.435-.07.68.518.254.61.867 2.115.942 2.27.076.152.126.33.025.532-.1.202-.15.33-.3.506-.152.176-.319.394-.456.529-.153.152-.313.318-.135.624.178.306.79 1.304 1.696 2.11 1.166 1.037 2.15 1.358 2.455 1.51.305.152.482.127.66-.076.177-.203.76-.888.963-1.192.203-.304.406-.254.685-.152.28.102 1.774.836 2.078.988.305.152.508.228.584.355.076.127.076.736-.168 1.422z"/>
+            </svg>
+            <span>Agenda tu cita</span>
+            <span class="btn-arrow">→</span>
+          </button>
+        </div>
+
+        <!-- Right Media: Empleadas WebP filling entire height -->
+        <div class="team-media">
+          <img 
+            src="assets/images/equipo-empleadas.webp" 
+            alt="Equipo de especialistas médicas de MBM Clinic" 
+            width="1376" 
+            height="768" 
+            loading="lazy"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 5: INSTALACIONES (Aligned to Left, Full Height Layout)
+         ========================================================================== -->
+    <section id="instalaciones" class="facilities-section" aria-label="Instalaciones de vanguardia">
+      <div class="facilities-grid">
+        <!-- Left Media: Instalaciones PNG aligned to left, filling full height -->
+        <div class="facilities-media">
+          <img 
+            src="assets/images/instalaciones.png" 
+            alt="Instalaciones arquitectónicas de vanguardia de MBM Clinic" 
+            width="1027" 
+            height="352" 
+            loading="lazy"
+          >
+        </div>
+
+        <!-- Right Content -->
+        <div class="facilities-content">
+          <span class="section-eyebrow">INSTALACIONES</span>
+          <h2 class="section-title text-dark">
+            Espacios diseñados<br>
+            para tu bienestar
+          </h2>
+          <p class="section-description">
+            Tecnología de vanguardia y un ambiente pensado en ti. Cada detalle arquitectónico ha sido concebido para brindar serenidad, privacidad y máxima bioseguridad.
+          </p>
+          <button class="btn-pill-light" data-open-booking>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.031 2C6.516 2 2.025 6.49 2.025 12.006c0 1.91.538 3.696 1.47 5.225L2.004 22l4.912-1.464a9.988 9.988 0 0 0 5.115 1.47h.005c5.514 0 10.005-4.49 10.005-10.006C22.041 6.49 17.55 2 12.031 2zm5.795 14.156c-.244.686-1.42 1.306-1.954 1.39-.51.08-1.173.114-1.897-.117-.438-.14-.999-.328-1.72-.64-3.033-1.316-5.006-4.38-5.158-4.582-.152-.202-1.233-1.642-1.233-3.13 0-1.49.778-2.222 1.054-2.527.276-.305.602-.38.803-.38.2 0 .402.002.576.01.186.008.435-.07.68.518.254.61.867 2.115.942 2.27.076.152.126.33.025.532-.1.202-.15.33-.3.506-.152.176-.319.394-.456.529-.153.152-.313.318-.135.624.178.306.79 1.304 1.696 2.11 1.166 1.037 2.15 1.358 2.455 1.51.305.152.482.127.66-.076.177-.203.76-.888.963-1.192.203-.304.406-.254.685-.152.28.102 1.774.836 2.078.988.305.152.508.228.584.355.076.127.076.736-.168 1.422z"/>
+            </svg>
+            <span>Agenda tu cita</span>
+            <span class="btn-arrow">→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 6: TESTIMONIOS & CTA SPLIT BANNER
+         ========================================================================== -->
+    <section id="testimonios" class="luxury-split-section" aria-label="Testimonios y agendamiento">
+      <div class="luxury-split-banner">
+          
+          <!-- Lado Izquierdo: Testimonios (100% código) -->
+          <div class="banner-panel banner-testimonials">
+            <div class="testimonials-ambient-glow" aria-hidden="true"></div>
+            
+            <div class="testimonials-content">
+              <div class="testimonials-header">
+                <h2 class="testimonials-title">
+                  <span class="testimonials-eyebrow">TESTIMONIOS —</span>
+                  <span class="testimonials-title-main">Historias que nos inspiran</span>
+                </h2>
+              </div>
+
+              <!-- Tarjeta de reseña (Carrusel) con Glassmorphism Oscuro -->
+              <div class="testimonial-carousel" aria-roledescription="carousel" aria-label="Reseñas de pacientes">
+                
+                <!-- Reseña 1: María Fernanda G. -->
+                <div class="testimonial-slide active" role="group" aria-roledescription="slide" aria-label="1 de 3">
+                  <div class="testimonial-pill-card">
+                    <div class="testimonial-initials-avatar" aria-hidden="true">
+                      <span>MF</span>
+                    </div>
+                    <div class="testimonial-quote-box">
+                      <blockquote class="testimonial-quote">
+                        “Una atención increíble, me sentí en las mejores manos. Sin duda la mejor clínica.”
+                      </blockquote>
+                      <cite class="testimonial-author">María Fernanda G.</cite>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Reseña 2: Dr. Alejandro Ramos -->
+                <div class="testimonial-slide" role="group" aria-roledescription="slide" aria-label="2 de 3">
+                  <div class="testimonial-pill-card">
+                    <div class="testimonial-initials-avatar" aria-hidden="true">
+                      <span>AR</span>
+                    </div>
+                    <div class="testimonial-quote-box">
+                      <blockquote class="testimonial-quote">
+                        “El profesionalismo y la calidez de todo el equipo médico hicieron mi tratamiento dental transparente y sin ninguna molestia.”
+                      </blockquote>
+                      <cite class="testimonial-author">Dr. Alejandro Ramos</cite>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Reseña 3: Valentina S. -->
+                <div class="testimonial-slide" role="group" aria-roledescription="slide" aria-label="3 de 3">
+                  <div class="testimonial-pill-card">
+                    <div class="testimonial-initials-avatar" aria-hidden="true">
+                      <span>VS</span>
+                    </div>
+                    <div class="testimonial-quote-box">
+                      <blockquote class="testimonial-quote">
+                        “Las instalaciones son un santuario de paz. Mi protocolo de cosmetología facial dejó mi piel luminosa desde la primera sesión.”
+                      </blockquote>
+                      <cite class="testimonial-author">Valentina S.</cite>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- Controles del carrusel (debajo de la tarjeta, centrados) -->
+              <div class="testimonial-controls" aria-label="Controles del carrusel">
+                <button class="btn-carousel-nav" id="prev-testimonial" aria-label="Testimonio anterior">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                  </svg>
+                </button>
+                
+                <div class="carousel-dots" role="tablist" aria-label="Seleccionar testimonio">
+                  <button class="carousel-dot active" role="tab" aria-selected="true" aria-label="Ver testimonio 1"></button>
+                  <button class="carousel-dot" role="tab" aria-selected="false" aria-label="Ver testimonio 2"></button>
+                  <button class="carousel-dot" role="tab" aria-selected="false" aria-label="Ver testimonio 3"></button>
+                </div>
+
+                <button class="btn-carousel-nav" id="next-testimonial" aria-label="Siguiente testimonio">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Línea diagonal divisoria dorada sutil -->
+          <svg class="banner-diagonal-divider" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">
+          <line x1="480" y1="0" x2="520" y2="1000" stroke="url(#goldDiagonalGrad)" stroke-width="2" vector-effect="non-scaling-stroke" />
+          <defs>
+            <linearGradient id="goldDiagonalGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="rgba(197, 160, 89, 0)" />
+              <stop offset="15%" stop-color="rgba(212, 175, 55, 0.45)" />
+              <stop offset="50%" stop-color="rgba(240, 215, 170, 0.95)" />
+              <stop offset="85%" stop-color="rgba(212, 175, 55, 0.45)" />
+              <stop offset="100%" stop-color="rgba(197, 160, 89, 0)" />
+            </linearGradient>
+          </defs>
+        </svg>
+
+          <!-- Lado Derecho: Call to Action ("Agenda tu cita hoy") -->
+          <div id="contacto" class="banner-panel banner-cta">
+            <div class="cta-overlay-gradient" aria-hidden="true"></div>
+            
+            <div class="cta-content">
+              <h2 class="cta-title">Agenda tu cita hoy</h2>
+              <p class="cta-subtitle">Da el primer paso hacia una vida más saludable</p>
+              
+              <a 
+                href="https://wa.me/525500000000?text=Hola%20MBM%20Clinic%2C%20quisiera%20agendar%20una%20cita%20de%20valoraci%C3%B3n" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="btn-whatsapp-pill"
+                aria-label="Escribir por WhatsApp a MBM Clinic"
+              >
+                <!-- WhatsApp SVG Icon -->
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.031 2C6.516 2 2.025 6.49 2.025 12.006c0 1.91.538 3.696 1.47 5.225L2.004 22l4.912-1.464a9.988 9.988 0 0 0 5.115 1.47h.005c5.514 0 10.005-4.49 10.005-10.006C22.041 6.49 17.55 2 12.031 2zm5.795 14.156c-.244.686-1.42 1.306-1.954 1.39-.51.08-1.173.114-1.897-.117-.438-.14-.999-.328-1.72-.64-3.033-1.316-5.006-4.38-5.158-4.582-.152-.202-1.233-1.642-1.233-3.13 0-1.49.778-2.222 1.054-2.527.276-.305.602-.38.803-.38.2 0 .402.002.576.01.186.008.435-.07.68.518.254.61.867 2.115.942 2.27.076.152.126.33.025.532-.1.202-.15.33-.3.506-.152.176-.319.394-.456.529-.153.152-.313.318-.135.624.178.306.79 1.304 1.696 2.11 1.166 1.037 2.15 1.358 2.455 1.51.305.152.508.228.584.355.076.127.076.736-.168 1.422z"/>
+                </svg>
+                <span>Escríbenos por WhatsApp</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+    </section>
+
+  
+    <!-- ==========================================================================
+         SECTION 7: HORARIOS & UBICACIÓN CON MAPA INTERACTIVO (Contacto)
+         ========================================================================== -->
+    <section id="contacto" class="location-schedule-section" aria-label="Ubicación y Horarios de atención de MBM Clinic">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="location-header animate-on-scroll">
+          <span class="section-eyebrow">UBICACIÓN & HORARIOS</span>
+          <h2 class="section-title text-light">Visítanos en nuestra clínica</h2>
+          <p class="section-description text-light">
+            Atención multidisciplinaria con previa cita en un ambiente exclusivo diseñado para tu salud, serenidad y confort.
+          </p>
+        </div>
+
+        <div class="location-grid">
+          <!-- Left Column: Horarios & Información -->
+          <div class="schedule-card animate-on-scroll">
+            <div class="schedule-card-glow" aria-hidden="true"></div>
+            
+            <div class="schedule-header">
+              <div class="schedule-icon-pill">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3 class="schedule-title">Horarios de Atención</h3>
+                <span class="schedule-status-badge">
+                  <span class="status-dot"></span> Previa Cita
+                </span>
+              </div>
+            </div>
+
+            <!-- Schedule List -->
+            <ul class="schedule-list">
+              <li class="schedule-item">
+                <span class="schedule-days">Lunes – Viernes</span>
+                <div class="schedule-time-group">
+                  <span class="schedule-time">10:00 am – 2:00 pm</span>
+                  <span class="schedule-sep">•</span>
+                  <span class="schedule-time">3:00 pm – 6:00 pm</span>
+                </div>
+              </li>
+              <li class="schedule-item">
+                <span class="schedule-days">Sábado</span>
+                <span class="schedule-time">10:00 am – 4:00 pm</span>
+              </li>
+              <li class="schedule-item closed">
+                <span class="schedule-days">Domingo</span>
+                <span class="schedule-time">Cerrado (Urgencias vía WhatsApp)</span>
+              </li>
+            </ul>
+
+            <div class="schedule-divider" aria-hidden="true"></div>
+
+            <!-- Location Details & Action Buttons -->
+            <div class="location-info-block">
+              <div class="location-info-row">
+                <svg class="location-pin-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <div>
+                  <span class="location-state-label">Estado de México (EDOMEX)</span>
+                  <p class="location-state-sub">Ubicación de fácil acceso con estacionamiento seguro.</p>
+                </div>
+              </div>
+
+              <div class="location-actions">
+                <a href="https://maps.app.goo.gl/T7DLmLPPUJEWCG73A" target="_blank" rel="noopener noreferrer" class="btn-location-maps" aria-label="Abrir ubicación de MBM Clinic en Google Maps">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"></polygon>
+                    <line x1="9" y1="3" x2="9" y2="18"></line>
+                    <line x1="15" y1="6" x2="15" y2="21"></line>
+                  </svg>
+                  <span>Abrir en Google Maps</span>
+                  <span class="btn-arrow">↗</span>
+                </a>
+
+                <button class="btn-location-booking" data-open-booking>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12.031 2C6.516 2 2.025 6.49 2.025 12.006c0 1.91.538 3.696 1.47 5.225L2.004 22l4.912-1.464a9.988 9.988 0 0 0 5.115 1.47h.005c5.514 0 10.005-4.49 10.005-10.006C22.041 6.49 17.55 2 12.031 2zm5.795 14.156c-.244.686-1.42 1.306-1.954 1.39-.51.08-1.173.114-1.897-.117-.438-.14-.999-.328-1.72-.64-3.033-1.316-5.006-4.38-5.158-4.582-.152-.202-1.233-1.642-1.233-3.13 0-1.49.778-2.222 1.054-2.527.276-.305.602-.38.803-.38.2 0 .402.002.576.01.186.008.435-.07.68.518.254.61.867 2.115.942 2.27.076.152.126.33.025.532-.1.202-.15.33-.3.506-.152.176-.319.394-.456.529-.153.152-.313.318-.135.624.178.306.79 1.304 1.696 2.11 1.166 1.037 2.15 1.358 2.455 1.51.305.152.482.127.66-.076.177-.203.76-.888.963-1.192.203-.304.406-.254.685-.152.28.102 1.774.836 2.078.988.305.152.508.228.584.355.076.127.076.736-.168 1.422z"/>
+                  </svg>
+                  <span>Agendar cita previa</span>
+                  <span class="btn-arrow">→</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Mapa Interactivo Google Maps -->
+          <div class="map-interactive-wrapper animate-on-scroll">
+            <div class="map-frame-card">
+              <iframe 
+                class="google-map-iframe"
+                src="https://maps.google.com/maps?q=MBM+Clinic+Estado+de+Mexico&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                title="Mapa interactivo de ubicación de MBM Clinic en Estado de México"
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+              <div class="map-overlay-badge">
+                <span class="map-badge-icon">📍</span>
+                <div>
+                  <strong class="map-badge-title">MBM Clinic</strong>
+                  <span class="map-badge-sub">Estado de México • Citas y consultas</span>
+                </div>
+                <a href="https://maps.app.goo.gl/T7DLmLPPUJEWCG73A" target="_blank" rel="noopener noreferrer" class="map-badge-link" aria-label="Abrir ruta directa en Google Maps">
+                  Cómo llegar ↗
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================================================
+       SITE FOOTER
+       ========================================================================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <!-- Brand Wordmark with Shining Tooth -->
+        <a href="#inicio" class="site-logo" aria-label="MBM Clinic Inicio">
+          <span class="logo-icon-wrapper" aria-hidden="true">
+            <svg class="logo-tooth-shining" width="24" height="26" viewBox="0 0 24 26" fill="none">
+              <path d="M7 4C4.5 4 3 6.5 3 9.5C3 13 4.5 16.5 6 19C7 20.5 8 21 9 19.5C10 18 10.5 15.5 12 15.5C13.5 15.5 14 18 15 19.5C16 21 17 20.5 18 19C19.5 16.5 21 13 21 9.5C21 6.5 19.5 4 17 4C14.5 4 13.5 5.5 12 5.5C10.5 5.5 9.5 4 7 4Z" 
+                    fill="url(#footerToothGrad)" stroke="url(#footerToothStrokeGrad)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M19 1L19.8 3.2L22 4L19.8 4.8L19 7L18.2 4.8L16 4L18.2 3.2L19 1Z" fill="#FFF"/>
+              <path d="M5.5 2L5.9 3.1L7 3.5L5.9 3.9L5.5 5L5.1 3.9L4 3.5L5.1 3.1L5.5 2Z" fill="#F0DFC0" opacity="0.9"/>
+              <defs>
+                <linearGradient id="footerToothGrad" x1="4" y1="4" x2="20" y2="21" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#FDFBF7"/>
+                  <stop offset="45%" stop-color="#E8D3AB"/>
+                  <stop offset="85%" stop-color="#C5A059"/>
+                  <stop offset="100%" stop-color="#9A7B3E"/>
+                </linearGradient>
+                <linearGradient id="footerToothStrokeGrad" x1="3" y1="4" x2="21" y2="21" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#FFF"/>
+                  <stop offset="50%" stop-color="#D4AF37"/>
+                  <stop offset="100%" stop-color="#7D612B"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </span>
+          <div class="logo-text">
+            <span class="logo-brand">MBM</span>
+            <span class="logo-sub">CLINIC</span>
+          </div>
+        </a>
+
+        <!-- Footer Navigation Links -->
+        <nav class="footer-nav" aria-label="Navegación de pie de página">
+          <a href="#inicio" class="footer-link">Inicio</a>
+          <a href="#especialidades" class="footer-link">Especialidades</a>
+          <a href="#nuestra-clinica" class="footer-link">Nuestra Clínica</a>
+          <a href="#equipo" class="footer-link">Equipo</a>
+          <a href="#testimonios" class="footer-link">Testimonios</a>
+          <a href="#contacto" class="footer-link">Contacto</a>
+        </nav>
+
+        <!-- Social Icons & Location Pin -->
+        <div class="footer-right">
+          <div class="social-links">
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/mbm_clinic/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Instagram de MBM Clinic">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+
+            <!-- Facebook -->
+            <a href="https://www.facebook.com/mbm.clinic" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Facebook de MBM Clinic">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+
+            <!-- TikTok -->
+            <a href="https://www.tiktok.com/@mbm_clinic" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="TikTok de MBM Clinic">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+              </svg>
+            </a>
+          </div>
+
+          <!-- Location Badge -->
+          <a href="https://maps.app.goo.gl/T7DLmLPPUJEWCG73A" target="_blank" rel="noopener noreferrer" class="location-badge" aria-label="Ver ubicación de MBM Clinic en Google Maps">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>EDOMEX</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 MBM Clinic. Todos los derechos reservados. Excelencia en salud, bienestar y estética integral.</p>
+        <p><a href="https://maps.app.goo.gl/T7DLmLPPUJEWCG73A" target="_blank" rel="noopener noreferrer" class="footer-maps-link">Ver ubicación en Google Maps</a> • Aviso de Privacidad • Licencia Sanitaria COFEPRIS</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ==========================================================================
+       MODAL: APPOINTMENT BOOKING DRAWER / MODAL
+       ========================================================================== -->
+  <div id="booking-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-booking-title">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <div>
+          <span class="section-eyebrow" style="margin-bottom: 0.25rem;">ATENCIÓN PERSONALIZADA</span>
+          <h3 id="modal-booking-title" class="section-title text-light" style="font-size: 1.85rem; margin-bottom: 0.25rem;">Agenda tu cita</h3>
+          <p style="font-size: 0.875rem; color: var(--text-light-secondary);">Un asesor médico se comunicará contigo de inmediato. <a href="https://maps.app.goo.gl/T7DLmLPPUJEWCG73A" target="_blank" rel="noopener noreferrer" style="color: var(--gold-light); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; display: inline-flex; align-items: center; gap: 4px; margin-left: 6px;"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align: -1px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>Ver ubicación</a></p>
+        </div>
+        <button id="close-booking-modal" class="modal-close-btn" aria-label="Cerrar formulario de cita">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <form id="appointment-form" class="booking-form">
+        <div class="form-group">
+          <label for="booking-name" class="form-label">Nombre completo *</label>
+          <input type="text" id="booking-name" class="form-input" placeholder="Ej. Ana Sofía Morales" required>
+        </div>
+
+        <div class="form-group">
+          <label for="booking-phone" class="form-label">Teléfono / WhatsApp *</label>
+          <input type="tel" id="booking-phone" class="form-input" placeholder="+52 55 ..." required>
+        </div>
+
+        <div class="form-group">
+          <label for="booking-specialty" class="form-label">Especialidad de interés *</label>
+          <select id="booking-specialty" class="form-select" required>
+            <option value="" disabled selected>Selecciona una especialidad</option>
+            <option value="Odontología">Odontología Integral & Estética</option>
+            <option value="Cosmetología">Cosmetología Médica Avanzada</option>
+            <option value="Fisioterapia">Fisioterapia & Rehabilitación</option>
+            <option value="Nutrición">Nutrición Clínica & Longevidad</option>
+            <option value="Psicología">Psicología & Bienestar Emocional</option>
+            <option value="Medicina Estética">Medicina Estética & Antiaging</option>
+            <option value="Valoración General">Valoración Médica Multidisciplinaria</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="booking-date" class="form-label">Fecha deseada</label>
+          <input type="date" id="booking-date" class="form-input">
+        </div>
+
+        <div class="form-group">
+          <label for="booking-notes" class="form-label">Comentarios o motivo de consulta</label>
+          <textarea id="booking-notes" class="form-textarea" rows="3" placeholder="Describe brevemente tus objetivos o dudas..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary" style="margin-top: 0.5rem; justify-content: center;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.031 2C6.516 2 2.025 6.49 2.025 12.006c0 1.91.538 3.696 1.47 5.225L2.004 22l4.912-1.464a9.988 9.988 0 0 0 5.115 1.47h.005c5.514 0 10.005-4.49 10.005-10.006C22.041 6.49 17.55 2 12.031 2z"/>
+          </svg>
+          <span>Confirmar y contactar por WhatsApp</span>
+          <span class="btn-arrow">→</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+
+  <!-- Main JavaScript Bundle -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
