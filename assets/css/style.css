@@ -622,10 +622,10 @@ a:hover .btn-arrow {
   z-index: 2;
   background: linear-gradient(
     90deg,
-    rgba(14, 12, 10, 0.94) 0%,
-    rgba(14, 12, 10, 0.88) 32%,
-    rgba(14, 12, 10, 0.45) 60%,
-    rgba(14, 12, 10, 0.15) 100%
+    rgba(14, 12, 10, 0.70) 0%,
+    rgba(14, 12, 10, 0.52) 35%,
+    rgba(14, 12, 10, 0.18) 70%,
+    transparent 100%
   );
 }
 
@@ -634,9 +634,9 @@ a:hover .btn-arrow {
   inset: 0;
   z-index: 2;
   background: radial-gradient(
-    circle at 20% 50%,
-    rgba(14, 12, 10, 0.5) 0%,
-    transparent 70%
+    circle at 18% 50%,
+    rgba(14, 12, 10, 0.32) 0%,
+    transparent 65%
   );
 }
 
@@ -741,7 +741,7 @@ a:hover .btn-arrow {
    ========================================================================== */
 .specialties-section {
   position: relative;
-  background-color: var(--bg-champagne);
+  background-color: #FCFAF7;
   padding-block: clamp(5rem, 8vw, 7rem);
   border-top: 1px solid rgba(197, 160, 89, 0.15);
   border-bottom: 1px solid rgba(197, 160, 89, 0.15);
@@ -961,7 +961,9 @@ a:hover .btn-arrow {
    ========================================================================== */
 .about-section {
   position: relative;
-  background-color: var(--bg-champagne);
+  background-color: #EFE4D6;
+  border-top: 1px solid rgba(197, 160, 89, 0.3);
+  border-bottom: 1px solid rgba(197, 160, 89, 0.3);
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 250'%3E%3Ctext x='85%25' y='60%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia, serif' font-weight='600' font-size='190' fill='rgba(197,160,89,0.07)'%3EMBM%3C/text%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: right 5% center;
@@ -1988,9 +1990,10 @@ a.location-badge:hover {
    ========================================================================== */
 .location-schedule-section {
   position: relative;
-  background-color: #0E0C0A;
+  background-color: #F4EEE5;
   padding: clamp(4.5rem, 7vw, 7rem) 0;
-  border-top: 1px solid var(--gold-border);
+  border-top: 1px solid rgba(197, 160, 89, 0.35);
+  border-bottom: 1px solid rgba(197, 160, 89, 0.35);
   overflow: hidden;
 }
 
@@ -2020,12 +2023,11 @@ a.location-badge:hover {
 /* Schedule Card */
 .schedule-card {
   position: relative;
-  background: rgba(22, 19, 16, 0.75);
-  border: 1px solid var(--gold-border);
+  background: #FFFFFF;
+  border: 1px solid rgba(197, 160, 89, 0.35);
   border-radius: var(--radius-lg);
   padding: clamp(2rem, 3.5vw, 3rem);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.06);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -2065,8 +2067,8 @@ a.location-badge:hover {
 .schedule-title {
   font-family: var(--font-serif);
   font-size: 1.65rem;
-  color: var(--text-light-primary);
-  font-weight: 500;
+  color: var(--text-dark-primary);
+  font-weight: 600;
   margin-bottom: 0.25rem;
 }
 
@@ -2110,8 +2112,8 @@ a.location-badge:hover {
 }
 
 .schedule-days {
-  color: var(--text-light-primary);
-  font-weight: 500;
+  color: var(--text-dark-primary);
+  font-weight: 600;
 }
 
 .schedule-time-group {
@@ -2121,8 +2123,8 @@ a.location-badge:hover {
 }
 
 .schedule-time {
-  color: var(--gold-light);
-  font-weight: 600;
+  color: #7D612B;
+  font-weight: 700;
   font-feature-settings: "tnum";
 }
 
@@ -2160,12 +2162,12 @@ a.location-badge:hover {
   display: block;
   font-size: 1.05rem;
   font-weight: 600;
-  color: var(--text-light-primary);
+  color: var(--text-dark-primary);
 }
 
 .location-state-sub {
   font-size: 0.875rem;
-  color: var(--text-light-secondary);
+  color: var(--text-dark-secondary);
   margin-top: 0.15rem;
 }
 
@@ -2179,13 +2181,13 @@ a.location-badge:hover {
   display: inline-flex;
   align-items: center;
   gap: 0.6rem;
-  background: rgba(197, 160, 89, 0.12);
-  border: 1px solid var(--gold-border);
-  color: var(--text-light-primary);
+  background: #FAF7F2;
+  border: 1px solid rgba(197, 160, 89, 0.45);
+  color: var(--text-dark-primary);
   padding: 0.85rem 1.4rem;
   border-radius: var(--radius-full);
   font-size: 0.875rem;
-  font-weight: 500;
+  font-weight: 600;
   text-decoration: none;
   transition: all var(--duration-fast) var(--ease-out);
 }
@@ -2326,9 +2328,9 @@ a.location-badge:hover {
   .hero-overlay {
     background: linear-gradient(
       180deg,
-      rgba(14, 12, 10, 0.35) 0%,
-      rgba(14, 12, 10, 0.65) 45%,
-      rgba(14, 12, 10, 0.92) 100%
+      rgba(14, 12, 10, 0.15) 0%,
+      rgba(14, 12, 10, 0.40) 45%,
+      rgba(14, 12, 10, 0.78) 100%
     ) !important;
   }
 
@@ -2348,4 +2350,63 @@ a.location-badge:hover {
     width: 100%;
     text-align: center;
   }
+}
+
+/* Location Phone Row & Direct Link */
+.location-phone-block {
+  margin-top: 0.85rem;
+}
+
+.location-phone-tag {
+  display: block;
+  font-size: 0.8125rem;
+  color: var(--text-dark-secondary);
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+.location-phone-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #6E4F1E;
+  text-decoration: none;
+  font-feature-settings: "tnum";
+  transition: color var(--duration-fast) var(--ease-out), transform var(--duration-fast) var(--ease-out);
+}
+
+.location-phone-link:hover {
+  color: #9E7D3B;
+  transform: translateX(2px);
+}
+
+.location-phone-link svg {
+  color: #25D366;
+}
+
+.footer-phone-direct {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(197, 160, 89, 0.1);
+  border: 1px solid var(--gold-border);
+  border-radius: var(--radius-full);
+  padding: 0.45rem 1rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--gold-light);
+  text-decoration: none;
+  transition: all var(--duration-fast) var(--ease-out);
+}
+
+.footer-phone-direct:hover {
+  background: rgba(197, 160, 89, 0.22);
+  color: #FFFFFF;
+  border-color: var(--gold-light);
+}
+
+.footer-phone-direct svg {
+  color: #25D366;
 }

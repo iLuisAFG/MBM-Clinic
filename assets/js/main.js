@@ -265,7 +265,7 @@ function initBookingModal() {
 
       const message = `Hola MBM Clinic, deseo agendar una consulta:\n\n*Nombre:* ${name}\n*Teléfono:* ${phone}\n*Especialidad:* ${specialty}\n*Fecha deseada:* ${date}\n*Comentarios:* ${notes || 'Ninguno'}`;
       const encodedMsg = encodeURIComponent(message);
-      const whatsappURL = `https://wa.me/525500000000?text=${encodedMsg}`;
+      const whatsappURL = `https://wa.me/5215664854431?text=${encodedMsg}`;
 
       closeModal();
       showToast('Redirigiendo a WhatsApp para confirmar tu cita...');

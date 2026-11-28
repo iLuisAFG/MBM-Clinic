@@ -7,3 +7,6 @@ Thumbs.db
 .impeccable/config.local.json
 .aider-desk/
 *.log
+
+.taste-skill/
+
