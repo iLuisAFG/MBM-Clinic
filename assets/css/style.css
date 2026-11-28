@@ -171,7 +171,8 @@ button {
 /* Accessible high-contrast eyebrow for light champagne/ivory surfaces */
 .specialties-section .section-eyebrow,
 .about-section .section-eyebrow,
-.facilities-section .section-eyebrow {
+.facilities-section .section-eyebrow,
+.location-schedule-section .section-eyebrow {
   color: #6E4F1E;
 }
 
@@ -1007,7 +1008,7 @@ a:hover .btn-arrow {
 }
 
 .about-content {
-  padding-left: clamp(0rem, 2vw, 1.5rem);
+  padding: clamp(1.25rem, 3vw, 2.5rem);
 }
 
 /* ==========================================================================
@@ -2055,12 +2056,12 @@ a.location-badge:hover {
   width: 46px;
   height: 46px;
   border-radius: 50%;
-  background: rgba(197, 160, 89, 0.12);
-  border: 1px solid rgba(197, 160, 89, 0.35);
+  background: rgba(197, 160, 89, 0.15);
+  border: 1px solid rgba(197, 160, 89, 0.4);
   display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--gold-light);
+  color: #6E4F1E;
   flex-shrink: 0;
 }
 
@@ -2077,10 +2078,10 @@ a.location-badge:hover {
   align-items: center;
   gap: 6px;
   font-size: 0.75rem;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--gold-light);
+  color: #166534;
 }
 
 .status-dot {
@@ -2133,8 +2134,8 @@ a.location-badge:hover {
 }
 
 .schedule-item.closed .schedule-time {
-  color: var(--text-light-muted);
-  font-weight: 400;
+  color: #786C5E;
+  font-weight: 500;
   font-size: 0.875rem;
 }
 
