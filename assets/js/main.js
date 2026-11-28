@@ -67,24 +67,45 @@ function initHeaderScroll() {
 function initMobileNav() {
   const toggleBtn = document.querySelector('.mobile-menu-btn');
   const drawer = document.querySelector('.mobile-drawer');
+  const closeBtn = document.querySelector('.mobile-drawer-close');
+  const backdrop = document.querySelector('.mobile-drawer-backdrop');
   const navLinks = document.querySelectorAll('.mobile-nav-link');
 
   if (!toggleBtn || !drawer) return;
 
-  const toggleDrawer = () => {
-    const isOpen = drawer.classList.toggle('open');
-    toggleBtn.setAttribute('aria-expanded', isOpen);
-    document.body.style.overflow = isOpen ? 'hidden' : '';
+  const openDrawer = () => {
+    drawer.classList.add('open');
+    toggleBtn.classList.add('open');
+    toggleBtn.setAttribute('aria-expanded', 'true');
+    document.body.style.overflow = 'hidden';
   };
 
-  toggleBtn.addEventListener('click', toggleDrawer);
+  const closeDrawer = () => {
+    drawer.classList.remove('open');
+    toggleBtn.classList.remove('open');
+    toggleBtn.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  };
+
+  toggleBtn.addEventListener('click', () => {
+    if (drawer.classList.contains('open')) {
+      closeDrawer();
+    } else {
+      openDrawer();
+    }
+  });
+
+  if (closeBtn) closeBtn.addEventListener('click', closeDrawer);
+  if (backdrop) backdrop.addEventListener('click', closeDrawer);
 
   navLinks.forEach(link => {
-    link.addEventListener('click', () => {
-      drawer.classList.remove('open');
-      toggleBtn.setAttribute('aria-expanded', 'false');
-      document.body.style.overflow = '';
-    });
+    link.addEventListener('click', closeDrawer);
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && drawer.classList.contains('open')) {
+      closeDrawer();
+    }
   });
 }
 

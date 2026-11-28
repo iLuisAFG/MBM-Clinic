@@ -84,24 +84,102 @@
       <button class="mobile-menu-btn" aria-label="Abrir menú de navegación" aria-expanded="false">
         <span class="hamburger-line"></span>
         <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
       </button>
     </div>
   </header>
 
-  <!-- Mobile Drawer Menu -->
-  <div class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Menú móvil">
-    <a href="#especialidades" class="mobile-nav-link">Especialidades</a>
-    <a href="#nuestra-clinica" class="mobile-nav-link">Nuestra Clínica</a>
-    <a href="#equipo" class="mobile-nav-link">Equipo</a>
-    <a href="#instalaciones" class="mobile-nav-link">Instalaciones</a>
-    <a href="#contacto" class="mobile-nav-link">Contacto</a>
-    <button class="btn-primary" data-open-booking style="margin-top: 1rem;">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path d="M12.031 2C6.516 2 2.025 6.49 2.025 12.006c0 1.91.538 3.696 1.47 5.225L2.004 22l4.912-1.464a9.988 9.988 0 0 0 5.115 1.47h.005c5.514 0 10.005-4.49 10.005-10.006C22.041 6.49 17.55 2 12.031 2zm5.795 14.156c-.244.686-1.42 1.306-1.954 1.39-.51.08-1.173.114-1.897-.117-.438-.14-.999-.328-1.72-.64-3.033-1.316-5.006-4.38-5.158-4.582-.152-.202-1.233-1.642-1.233-3.13 0-1.49.778-2.222 1.054-2.527.276-.305.602-.38.803-.38.2 0 .402.002.576.01.186.008.435-.07.68.518.254.61.867 2.115.942 2.27.076.152.126.33.025.532-.1.202-.15.33-.3.506-.152.176-.319.394-.456.529-.153.152-.313.318-.135.624.178.306.79 1.304 1.696 2.11 1.166 1.037 2.15 1.358 2.455 1.51.305.152.482.127.66-.076.177-.203.76-.888.963-1.192.203-.304.406-.254.685-.152.28.102 1.774.836 2.078.988.305.152.508.228.584.355.076.127.076.736-.168 1.422z"/>
-      </svg>
-      <span>Agenda tu cita</span>
-      <span class="btn-arrow">→</span>
-    </button>
+  <!-- Mobile Drawer Menu (Smooth Right Sidebar) -->
+  <div class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Menú móvil de MBM Clinic">
+    <!-- Backdrop overlay (click to close) -->
+    <div class="mobile-drawer-backdrop" aria-hidden="true"></div>
+
+    <!-- Right Sidebar Panel -->
+    <div class="mobile-drawer-panel">
+      <!-- Drawer Header -->
+      <div class="mobile-drawer-header">
+        <a href="#inicio" class="site-logo drawer-logo" aria-label="MBM Clinic Inicio">
+          <span class="logo-icon-wrapper" aria-hidden="true">
+            <svg class="logo-tooth-shining" width="22" height="24" viewBox="0 0 24 26" fill="none">
+              <path d="M7 4C4.5 4 3 6.5 3 9.5C3 13 4.5 16.5 6 19C7 20.5 8 21 9 19.5C10 18 10.5 15.5 12 15.5C13.5 15.5 14 18 15 19.5C16 21 17 20.5 18 19C19.5 16.5 21 13 21 9.5C21 6.5 19.5 4 17 4C14.5 4 13.5 5.5 12 5.5C10.5 5.5 9.5 4 7 4Z" 
+                    fill="url(#drawerToothGrad)" stroke="url(#drawerToothStrokeGrad)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M19 1L19.8 3.2L22 4L19.8 4.8L19 7L18.2 4.8L16 4L18.2 3.2L19 1Z" fill="#FFF"/>
+              <defs>
+                <linearGradient id="drawerToothGrad" x1="4" y1="4" x2="20" y2="21" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#FDFBF7"/>
+                  <stop offset="50%" stop-color="#C5A059"/>
+                  <stop offset="100%" stop-color="#7D612B"/>
+                </linearGradient>
+                <linearGradient id="drawerToothStrokeGrad" x1="3" y1="4" x2="21" y2="21" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#FFF"/>
+                  <stop offset="100%" stop-color="#7D612B"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </span>
+          <div class="logo-text">
+            <span class="logo-brand" style="font-size: 1.15rem;">MBM</span>
+            <span class="logo-sub" style="font-size: 0.55rem;">CLINIC</span>
+          </div>
+        </a>
+
+        <button class="mobile-drawer-close" aria-label="Cerrar menú">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Navigation Links -->
+      <nav class="mobile-drawer-nav" aria-label="Navegación principal móvil">
+        <a href="#inicio" class="mobile-nav-link">Inicio</a>
+        <a href="#especialidades" class="mobile-nav-link">Especialidades</a>
+        <a href="#nuestra-clinica" class="mobile-nav-link">Nuestra Clínica</a>
+        <a href="#equipo" class="mobile-nav-link">Equipo</a>
+        <a href="#instalaciones" class="mobile-nav-link">Instalaciones</a>
+        <a href="#testimonios" class="mobile-nav-link">Testimonios</a>
+        <a href="#contacto" class="mobile-nav-link">Ubicación & Horarios</a>
+      </nav>
+
+      <!-- Drawer Bottom: CTA & Direct Contact -->
+      <div class="mobile-drawer-footer">
+        <button class="btn-drawer-cta" data-open-booking>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.031 2C6.516 2 2.025 6.49 2.025 12.006c0 1.91.538 3.696 1.47 5.225L2.004 22l4.912-1.464a9.988 9.988 0 0 0 5.115 1.47h.005c5.514 0 10.005-4.49 10.005-10.006C22.041 6.49 17.55 2 12.031 2zm5.795 14.156c-.244.686-1.42 1.306-1.954 1.39-.51.08-1.173.114-1.897-.117-.438-.14-.999-.328-1.72-.64-3.033-1.316-5.006-4.38-5.158-4.582-.152-.202-1.233-1.642-1.233-3.13 0-1.49.778-2.222 1.054-2.527.276-.305.602-.38.803-.38.2 0 .402.002.576.01.186.008.435-.07.68.518.254.61.867 2.115.942 2.27.076.152.126.33.025.532-.1.202-.15.33-.3.506-.152.176-.319.394-.456.529-.153.152-.313.318-.135.624.178.306.79 1.304 1.696 2.11 1.166 1.037 2.15 1.358 2.455 1.51.305.152.482.127.66-.076.177-.203.76-.888.963-1.192.203-.304.406-.254.685-.152.28.102 1.774.836 2.078.988.305.152.508.228.584.355.076.127.076.736-.168 1.422z"/>
+          </svg>
+          <span>Agenda tu cita</span>
+          <span class="btn-arrow">→</span>
+        </button>
+
+        <a href="https://wa.me/5215664854431?text=Hola%20MBM%20Clinic%2C%20quisiera%20agendar%20una%20cita" target="_blank" rel="noopener noreferrer" class="drawer-phone-link">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.031 2C6.516 2 2.025 6.49 2.025 12.006c0 1.91.538 3.696 1.47 5.225L2.004 22l4.912-1.464a9.988 9.988 0 0 0 5.115 1.47h.005c5.514 0 10.005-4.49 10.005-10.006C22.041 6.49 17.55 2 12.031 2zm5.795 14.156c-.244.686-1.42 1.306-1.954 1.39-.51.08-1.173.114-1.897-.117-.438-.14-.999-.328-1.72-.64-3.033-1.316-5.006-4.38-5.158-4.582-.152-.202-1.233-1.642-1.233-3.13 0-1.49.778-2.222 1.054-2.527.276-.305.602-.38.803-.38.2 0 .402.002.576.01.186.008.435-.07.68.518.254.61.867 2.115.942 2.27.076.152.126.33.025.532-.1.202-.15.33-.3.506-.152.176-.319.394-.456.529-.153.152-.313.318-.135.624.178.306.79 1.304 1.696 2.11 1.166 1.037 2.15 1.358 2.455 1.51.305.152.482.127.66-.076.177-.203.76-.888.963-1.192.203-.304.406-.254.685-.152.28.102 1.774.836 2.078.988.305.152.508.228.584.355.076.127.076.736-.168 1.422z"/>
+          </svg>
+          <span>+52 1 56 6485 4431</span>
+        </a>
+
+        <div class="drawer-socials">
+          <a href="https://www.instagram.com/mbm_clinic/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Instagram">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/mbm.clinic" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Facebook">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+          </a>
+          <a href="https://www.tiktok.com/@mbm_clinic" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="TikTok">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.29 0 .58.04.86.12V9.42a6.34 6.34 0 0 0-.86-.06 6.34 6.34 0 0 0-6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 0 0 0 6.34-6.34V8.7a8.28 8.28 0 0 0 3.77.92V6.69z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
   </div>
 
   <main id="main-content">
