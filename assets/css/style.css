@@ -458,6 +458,10 @@ button {
 }
 
 /* Mobile Menu Toggle */
+.mobile-drawer {
+  display: none;
+}
+
 .mobile-menu-btn {
   display: none;
   width: 44px;
@@ -1868,6 +1872,7 @@ a:hover .btn-arrow {
 
   /* Mobile Right Sidebar Drawer (Smooth Physical Spring Hand-off) */
   .mobile-drawer {
+    display: block;
     position: fixed;
     inset: 0;
     z-index: 2500;
